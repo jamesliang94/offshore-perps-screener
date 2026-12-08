@@ -1,0 +1,75 @@
+Run at Tue Dec  8 02:43:00 UTC 2026
+Loaded   403 assets from Coinbase
+Loaded   668 assets from Kraken
+Loaded    85 assets from Gemini
+Loaded   204 assets from Binance.US
+Loaded   401 assets from Crypto.com
+Loaded   117 assets from Bitstamp
+Loaded   150 assets from Uphold
+Loaded    29 coins with US perp-style futures (Coinbase Derivatives)
+
+Perp venues scanned: Binance, Bitget, Bybit, OKX
+Threshold: $300M 24h volume on at least one venue
+16 coins qualify
+
+=== NO US perp-style futures (offshore-only perps) (9) ===
+Coin       Top vol $M     CB  KRK  GEM  BUS  CDC BSTP  UPH  #US  USPERP   Venues (vol $M)
+SOXL            3,751      -    -    -    -    -    -    -    0       -   Binance 3,751
+XAU             2,697      -    -    -    -    -    -    -    0       -   Binance 2,697, OKX 370
+NVDA            1,478      -    -    -    -    -    -    -    0       -   Binance 1,478
+SKHYNIX         1,188      -    -    -    -    -    -    -    0       -   Binance 1,188
+ANT             1,095      -    -    -    -    -    -    -    0       -   Binance 1,095
+XAG               900      -    -    -    -    -    -    -    0       -   Binance 900
+SPCX              711      -    -    -    -    -    -    -    0       -   Binance 711
+BZ                439      -    -    -    -    -    -    -    0       -   Binance 439
+CL                364      -    -    -    -    -    -    -    0       -   Binance 364
+
+=== NOT listed on any US exchange checked (spot) (9) ===
+Coin       Top vol $M     CB  KRK  GEM  BUS  CDC BSTP  UPH  #US  USPERP   Venues (vol $M)
+SOXL            3,751      -    -    -    -    -    -    -    0       -   Binance 3,751
+XAU             2,697      -    -    -    -    -    -    -    0       -   Binance 2,697, OKX 370
+NVDA            1,478      -    -    -    -    -    -    -    0       -   Binance 1,478
+SKHYNIX         1,188      -    -    -    -    -    -    -    0       -   Binance 1,188
+ANT             1,095      -    -    -    -    -    -    -    0       -   Binance 1,095
+XAG               900      -    -    -    -    -    -    -    0       -   Binance 900
+SPCX              711      -    -    -    -    -    -    -    0       -   Binance 711
+BZ                439      -    -    -    -    -    -    -    0       -   Binance 439
+CL                364      -    -    -    -    -    -    -    0       -   Binance 364
+
+=== Listed on only 1-2 US exchanges (0) ===
+(none)
+
+=== ALL qualifying coins (16) ===
+Coin       Top vol $M     CB  KRK  GEM  BUS  CDC BSTP  UPH  #US  USPERP   Venues (vol $M)
+BTC            20,791      Y    Y    Y    Y    Y    Y    Y    7       Y   Binance 20,791, OKX 10,939, Bybit 6,414, Bitget 3,594
+ETH             8,369      Y    Y    Y    Y    Y    Y    Y    7       Y   Binance 8,369, OKX 6,738, Bybit 2,062, Bitget 1,145
+SOXL            3,751      -    -    -    -    -    -    -    0       -   Binance 3,751
+XAU             2,697      -    -    -    -    -    -    -    0       -   Binance 2,697, OKX 370
+SOL             1,993      Y    Y    Y    Y    Y    Y    -    6       Y   Binance 1,993, OKX 901, Bybit 550
+ZEC             1,797      Y    Y    Y    Y    -    Y    -    5       Y   Binance 1,797
+NVDA            1,478      -    -    -    -    -    -    -    0       -   Binance 1,478
+SKHYNIX         1,188      -    -    -    -    -    -    -    0       -   Binance 1,188
+ANT             1,095      -    -    -    -    -    -    -    0       -   Binance 1,095
+XAG               900      -    -    -    -    -    -    -    0       -   Binance 900
+XRP               774      Y    Y    Y    Y    Y    Y    -    6       Y   Binance 774
+HYPE              729      Y    Y    Y    Y    Y    Y    Y    7       Y   Binance 729
+SPCX              711      -    -    -    -    -    -    -    0       -   Binance 711
+BZ                439      -    -    -    -    -    -    -    0       -   Binance 439
+CL                364      -    -    -    -    -    -    -    0       -   Binance 364
+BNB               360      Y    Y    Y    Y    -    Y    Y    6       Y   Binance 360
+
+Legend: CB=Coinbase, KRK=Kraken, GEM=Gemini, BUS=Binance.US, CDC=Crypto.com, BSTP=Bitstamp, UPH=Uphold
+
+=== DIAGNOSTICS ===
+Coinbase futures products returned: 100
+
+-- ZEC --
+Offshore perps seen (any volume):
+  Binance (Futures) | ZECUSDT | index_id=ZEC -> ZEC | vol $1,797M
+Coinbase futures products mentioning it:
+  ZEC-20DEC30-CDE | Zcash Perpetual | venue=cde root=ZEC expiry=2089-12-30T16:00:00Z
+Spot listings: CB=Y, KRK=Y, GEM=Y, BUS=Y, CDC=-, BSTP=Y, UPH=-
+Qualifies (>= threshold): yes | USPERP: Y
+
+USPERP = US-regulated perp-style future on Coinbase Derivatives
+Y = listed, - = not listed, ? = exchange data unavailable
