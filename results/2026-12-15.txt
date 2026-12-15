@@ -1,0 +1,68 @@
+Run at Tue Dec 15 10:26:38 UTC 2026
+Loaded   403 assets from Coinbase
+Loaded   671 assets from Kraken
+Loaded    85 assets from Gemini
+Loaded   206 assets from Binance.US
+Loaded   393 assets from Crypto.com
+Loaded   117 assets from Bitstamp
+Loaded   150 assets from Uphold
+Loaded    29 coins with US perp-style futures (Coinbase Derivatives)
+
+Perp venues scanned: Binance, Bitget, Bybit, OKX
+Threshold: $300M 24h volume on at least one venue
+13 coins qualify
+
+=== NO US perp-style futures (offshore-only perps) (7) ===
+Coin       Top vol $M     CB  KRK  GEM  BUS  CDC BSTP  UPH  #US  USPERP   Venues (vol $M)
+SOXL            3,615      -    -    -    -    -    -    -    0       -   Binance 3,615
+XAU             2,045      -    -    -    -    -    -    -    0       -   Binance 2,045
+ANT             1,653      -    -    -    -    -    -    -    0       -   Binance 1,653
+SKHYNIX         1,012      -    -    -    -    -    -    -    0       -   Binance 1,012
+NVDA            1,006      -    -    -    -    -    -    -    0       -   Binance 1,006
+BZ                332      -    -    -    -    -    -    -    0       -   Binance 332
+CL                328      -    -    -    -    -    -    -    0       -   Binance 328
+
+=== NOT listed on any US exchange checked (spot) (7) ===
+Coin       Top vol $M     CB  KRK  GEM  BUS  CDC BSTP  UPH  #US  USPERP   Venues (vol $M)
+SOXL            3,615      -    -    -    -    -    -    -    0       -   Binance 3,615
+XAU             2,045      -    -    -    -    -    -    -    0       -   Binance 2,045
+ANT             1,653      -    -    -    -    -    -    -    0       -   Binance 1,653
+SKHYNIX         1,012      -    -    -    -    -    -    -    0       -   Binance 1,012
+NVDA            1,006      -    -    -    -    -    -    -    0       -   Binance 1,006
+BZ                332      -    -    -    -    -    -    -    0       -   Binance 332
+CL                328      -    -    -    -    -    -    -    0       -   Binance 328
+
+=== Listed on only 1-2 US exchanges (0) ===
+(none)
+
+=== ALL qualifying coins (13) ===
+Coin       Top vol $M     CB  KRK  GEM  BUS  CDC BSTP  UPH  #US  USPERP   Venues (vol $M)
+BTC            15,161      Y    Y    Y    Y    Y    Y    Y    7       Y   Binance 15,161, OKX 8,514, Bybit 5,790, Bitget 3,503
+ETH             7,733      Y    Y    Y    Y    Y    Y    Y    7       Y   Binance 7,733, OKX 6,021, Bybit 1,905, Bitget 1,279
+SOXL            3,615      -    -    -    -    -    -    -    0       -   Binance 3,615
+XAU             2,045      -    -    -    -    -    -    -    0       -   Binance 2,045
+ANT             1,653      -    -    -    -    -    -    -    0       -   Binance 1,653
+ZEC             1,479      Y    Y    Y    Y    -    Y    -    5       Y   Binance 1,479
+SOL             1,388      Y    Y    Y    Y    Y    Y    -    6       Y   Binance 1,388, OKX 647, Bybit 424
+SKHYNIX         1,012      -    -    -    -    -    -    -    0       -   Binance 1,012
+NVDA            1,006      -    -    -    -    -    -    -    0       -   Binance 1,006
+HYPE              582      Y    Y    Y    Y    Y    Y    Y    7       Y   Binance 582
+XRP               538      Y    Y    Y    Y    Y    Y    -    6       Y   Binance 538
+BZ                332      -    -    -    -    -    -    -    0       -   Binance 332
+CL                328      -    -    -    -    -    -    -    0       -   Binance 328
+
+Legend: CB=Coinbase, KRK=Kraken, GEM=Gemini, BUS=Binance.US, CDC=Crypto.com, BSTP=Bitstamp, UPH=Uphold
+
+=== DIAGNOSTICS ===
+Coinbase futures products returned: 102
+
+-- ZEC --
+Offshore perps seen (any volume):
+  Binance (Futures) | ZECUSDT | index_id=ZEC -> ZEC | vol $1,479M
+Coinbase futures products mentioning it:
+  ZEC-20DEC30-CDE | Zcash Perpetual | venue=cde root=ZEC expiry=2089-12-30T16:00:00Z
+Spot listings: CB=Y, KRK=Y, GEM=Y, BUS=Y, CDC=-, BSTP=Y, UPH=-
+Qualifies (>= threshold): yes | USPERP: Y
+
+USPERP = US-regulated perp-style future on Coinbase Derivatives
+Y = listed, - = not listed, ? = exchange data unavailable
