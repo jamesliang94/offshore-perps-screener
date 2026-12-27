@@ -1,4 +1,4 @@
-Run at Sat Dec 26 17:53:30 UTC 2026
+Run at Sun Dec 27 18:18:11 UTC 2026
 Loaded   403 assets from Coinbase
 Loaded   672 assets from Kraken
 Loaded    85 assets from Gemini
@@ -23,10 +23,10 @@ Threshold: $300M 24h volume on at least one venue
 
 === ALL qualifying coins (4) ===
 Coin       Top vol $M     CB  KRK  GEM  BUS  CDC BSTP  UPH  #US  USPERP   Venues (vol $M)
-BTC             8,076      Y    Y    Y    Y    Y    Y    Y    7       Y   Binance 8,076, OKX 4,747, Bybit 3,760, Bitget 1,835
-ETH             4,788      Y    Y    Y    Y    Y    Y    Y    7       Y   Binance 4,788, OKX 3,840, Bybit 1,153, Bitget 792
-ZEC               987      Y    Y    Y    Y    -    Y    -    5       Y   Binance 987, OKX 901
-SOL               689      Y    Y    Y    Y    Y    Y    -    6       Y   Binance 689, OKX 380
+BTC             6,731      Y    Y    Y    Y    Y    Y    Y    7       Y   Binance 6,731, OKX 4,178, Bybit 2,828, Bitget 1,723
+ETH             4,371      Y    Y    Y    Y    Y    Y    Y    7       Y   Binance 4,371, OKX 3,818, Bybit 988, Bitget 847
+ZEC               781      Y    Y    Y    Y    -    Y    -    5       Y   Binance 781, OKX 776
+SOL               631      Y    Y    Y    Y    Y    Y    -    6       Y   Binance 631, OKX 378
 
 Legend: CB=Coinbase, KRK=Kraken, GEM=Gemini, BUS=Binance.US, CDC=Crypto.com, BSTP=Bitstamp, UPH=Uphold
 
@@ -35,8 +35,8 @@ Coinbase futures products returned: 158
 
 -- ZEC --
 Offshore perps seen (any volume):
-  Binance (Futures) | ZECUSDT | index_id=ZEC -> ZEC | vol $987M
-  OKX (Futures) | ZEC-USDT-SWAP | index_id=ZEC -> ZEC | vol $901M
+  Binance (Futures) | ZECUSDT | index_id=ZEC -> ZEC | vol $781M
+  OKX (Futures) | ZEC-USDT-SWAP | index_id=ZEC -> ZEC | vol $776M
 Coinbase futures products mentioning it:
   ZEC-20DEC30-CDE | Zcash Perpetual | venue=cde root=ZEC expiry=2089-12-30T16:00:00Z
 Spot listings: CB=Y, KRK=Y, GEM=Y, BUS=Y, CDC=-, BSTP=Y, UPH=-
