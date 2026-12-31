@@ -1,0 +1,69 @@
+Run at Thu Dec 31 20:20:28 UTC 2026
+Loaded   403 assets from Coinbase
+Loaded   672 assets from Kraken
+Loaded    85 assets from Gemini
+Loaded   203 assets from Binance.US
+Loaded   387 assets from Crypto.com
+Loaded   117 assets from Bitstamp
+Loaded   150 assets from Uphold
+Loaded    87 coins with US perp-style futures (Coinbase Derivatives)
+
+Perp venues scanned: Binance, Bitget, Bybit, OKX
+Threshold: $300M 24h volume on at least one venue
+13 coins qualify
+
+=== NO US perp-style futures (offshore-only perps) (7) ===
+Coin       Top vol $M     CB  KRK  GEM  BUS  CDC BSTP  UPH  #US  USPERP   Venues (vol $M)
+XAU             1,899      -    -    -    -    -    -    -    0       -   Binance 1,899
+SOXL            1,600      -    -    -    -    -    -    -    0       -   Binance 1,600
+ANT             1,137      -    -    -    -    -    -    -    0       -   Binance 1,137
+XAG             1,114      -    -    -    -    -    -    -    0       -   Binance 1,114
+NVDA              391      -    -    -    -    -    -    -    0       -   Binance 391
+BZ                384      -    -    -    -    -    -    -    0       -   Binance 384
+CL                340      -    -    -    -    -    -    -    0       -   Binance 340
+
+=== NOT listed on any US exchange checked (spot) (7) ===
+Coin       Top vol $M     CB  KRK  GEM  BUS  CDC BSTP  UPH  #US  USPERP   Venues (vol $M)
+XAU             1,899      -    -    -    -    -    -    -    0       -   Binance 1,899
+SOXL            1,600      -    -    -    -    -    -    -    0       -   Binance 1,600
+ANT             1,137      -    -    -    -    -    -    -    0       -   Binance 1,137
+XAG             1,114      -    -    -    -    -    -    -    0       -   Binance 1,114
+NVDA              391      -    -    -    -    -    -    -    0       -   Binance 391
+BZ                384      -    -    -    -    -    -    -    0       -   Binance 384
+CL                340      -    -    -    -    -    -    -    0       -   Binance 340
+
+=== Listed on only 1-2 US exchanges (0) ===
+(none)
+
+=== ALL qualifying coins (13) ===
+Coin       Top vol $M     CB  KRK  GEM  BUS  CDC BSTP  UPH  #US  USPERP   Venues (vol $M)
+BTC            16,690      Y    Y    Y    Y    Y    Y    Y    7       Y   Binance 16,690, OKX 9,469, Bybit 6,270, Bitget 3,185
+ETH             9,142      Y    Y    Y    Y    Y    Y    Y    7       Y   Binance 9,142, OKX 6,929, Bybit 1,856, Bitget 1,227
+ZEC             2,799      Y    Y    Y    Y    -    Y    -    5       Y   Binance 2,799, OKX 2,751
+XAU             1,899      -    -    -    -    -    -    -    0       -   Binance 1,899
+SOL             1,714      Y    Y    Y    Y    Y    Y    -    6       Y   Binance 1,714, OKX 1,043, Bybit 544
+SOXL            1,600      -    -    -    -    -    -    -    0       -   Binance 1,600
+ANT             1,137      -    -    -    -    -    -    -    0       -   Binance 1,137
+XAG             1,114      -    -    -    -    -    -    -    0       -   Binance 1,114
+HYPE              604      Y    Y    Y    Y    Y    Y    Y    7       Y   Binance 604
+XRP               527      Y    Y    Y    Y    Y    Y    -    6       Y   Binance 527
+NVDA              391      -    -    -    -    -    -    -    0       -   Binance 391
+BZ                384      -    -    -    -    -    -    -    0       -   Binance 384
+CL                340      -    -    -    -    -    -    -    0       -   Binance 340
+
+Legend: CB=Coinbase, KRK=Kraken, GEM=Gemini, BUS=Binance.US, CDC=Crypto.com, BSTP=Bitstamp, UPH=Uphold
+
+=== DIAGNOSTICS ===
+Coinbase futures products returned: 158
+
+-- ZEC --
+Offshore perps seen (any volume):
+  Binance (Futures) | ZECUSDT | index_id=ZEC -> ZEC | vol $2,799M
+  OKX (Futures) | ZEC-USDT-SWAP | index_id=ZEC -> ZEC | vol $2,751M
+Coinbase futures products mentioning it:
+  ZEC-20DEC30-CDE | Zcash Perpetual | venue=cde root=ZEC expiry=2089-12-30T16:00:00Z
+Spot listings: CB=Y, KRK=Y, GEM=Y, BUS=Y, CDC=-, BSTP=Y, UPH=-
+Qualifies (>= threshold): yes | USPERP: Y
+
+USPERP = US-regulated perp-style future on Coinbase Derivatives
+Y = listed, - = not listed, ? = exchange data unavailable
